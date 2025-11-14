@@ -1,0 +1,2 @@
+# trigosystem
+yoko na
